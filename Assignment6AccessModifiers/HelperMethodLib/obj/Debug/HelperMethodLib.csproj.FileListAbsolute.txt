@@ -1,0 +1,5 @@
+C:\Users\Aishwarya.Jagdale\Documents\Visual Studio 2015\Projects\Day wise Practice\HelperMethodLib\bin\Debug\HelperMethodLib.dll
+C:\Users\Aishwarya.Jagdale\Documents\Visual Studio 2015\Projects\Day wise Practice\HelperMethodLib\bin\Debug\HelperMethodLib.pdb
+C:\Users\Aishwarya.Jagdale\Documents\Visual Studio 2015\Projects\Day wise Practice\HelperMethodLib\obj\Debug\HelperMethodLib.csprojResolveAssemblyReference.cache
+C:\Users\Aishwarya.Jagdale\Documents\Visual Studio 2015\Projects\Day wise Practice\HelperMethodLib\obj\Debug\HelperMethodLib.dll
+C:\Users\Aishwarya.Jagdale\Documents\Visual Studio 2015\Projects\Day wise Practice\HelperMethodLib\obj\Debug\HelperMethodLib.pdb

@@ -1,0 +1,5 @@
+D:\Aishwarya.Net\C#.NET\Practice\Vending_lib\bin\Debug\Vending_lib.dll
+D:\Aishwarya.Net\C#.NET\Practice\Vending_lib\bin\Debug\Vending_lib.pdb
+D:\Aishwarya.Net\C#.NET\Practice\Vending_lib\obj\Debug\Vending_lib.dll
+D:\Aishwarya.Net\C#.NET\Practice\Vending_lib\obj\Debug\Vending_lib.pdb
+D:\Aishwarya.Net\C#.NET\Practice\Vending_lib\obj\Debug\Vending_lib.csprojResolveAssemblyReference.cache
